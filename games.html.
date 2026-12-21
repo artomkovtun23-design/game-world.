@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ігри — Game World</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#10111c;color:white;font-family:Arial}
+header{text-align:center;background:#191b2c;padding:25px}
+h1{color:#a78bff}
+nav{text-align:center;padding:20px}
+nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
+nav a:hover{color:#a78bff}
+h2{text-align:center;margin:30px}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;padding:15px}
+.card{background:#202237;border:1px solid #514078;border-radius:15px;padding:22px;width:280px;text-align:center}
+.card h3{color:#a78bff;font-size:23px}
+.card p{line-height:1.5;color:#ddd}
+.btn{display:inline-block;background:#784cff;color:white;padding:12px 20px;border-radius:9px;text-decoration:none;margin-top:10px}
+footer{text-align:center;padding:25px;color:#aaa}
+</style>
+</head>
+<body>
+<header>
+<h1>🎮 НАШІ ІГРИ</h1>
+<p>Обирай свою пригоду!</p>
+</header>
+
+<nav>
+<a href="index.html">Головна</a>
+<a href="games.html">Ігри</a>
+<a href="about.html">Про сайт</a>
+</nav>
+
+<h2>🔥 Каталог ігор</h2>
+
+<div class="cards">
+<div class="card">
+<h3>ROBLOX</h3>
+<p>Величезний світ ігор, пригод та цікавих режимів.</p>
+<a class="btn" href="https://www.roblox.com/" target="_blank">Відкрити</a>
+</div>
+
+<div class="card">
+<h3>POPPY PLAYTIME</h3>
+<p>Досліджуй загадкову фабрику та відкривай таємниці.</p>
+<a class="btn" href="https://store.steampowered.com/" target="_blank">Дізнатися більше</a>
+</div>
+
+<div class="card">
+<h3>MINECRAFT</h3>
+<p>Будуй, досліджуй і створюй власний світ.</p>
+<a class="btn" href="https://www.minecraft.net/" target="_blank">Відкрити</a>
+</div>
+
+<div class="card">
+<h3>FIVE NIGHTS AT FREDDY'S</h3>
+<p>Загадкова гра з аніматроніками.</p>
+<a class="btn" href="https://store.steampowered.com/" target="_blank">Дізнатися більше</a>
+</div>
+</div>
+
+<footer>
+© 2026 Game World | Ковтун Артьом
+</footer>
+</body>
+</html>
